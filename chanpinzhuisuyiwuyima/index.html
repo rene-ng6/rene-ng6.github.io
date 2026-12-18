@@ -1,0 +1,1109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产品追溯一物一码_防伪溯源解决方案_一物一码体系</title>
+<meta name="description" content="产品追溯一物一码体系：为食品、药品、化妆品提供防伪溯源、全链路追溯与数字化管理服务，一物一码让每件商品来源可查、去向可追、责任可究。">
+<meta name="keywords" content="产品追溯,一物一码,防伪溯源,数字化追溯,码上溯源,食品追溯">
+<meta name="author" content="溯源码">
+<link rel="canonical" href="https://www.suyuanma.example/">
+<meta property="og:title" content="产品追溯一物一码_防伪溯源解决方案_一物一码体系">
+<meta property="og:description" content="产品追溯一物一码体系，为食品、药品、化妆品等提供防伪溯源、全链路追溯与数字化管理服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "溯源码",
+  "url": "https://www.suyuanma.example/",
+  "description": "产品追溯一物一码服务商，提供防伪溯源、全链路追溯、数字化赋码与消费者扫码服务平台。",
+  "foundingDate": "2016-05-18",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-820-6688",
+    "contactType": "customer service",
+    "areaServed": "CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "溯源码 产品追溯一物一码",
+  "url": "https://www.suyuanma.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#14635a;
+  --brand-deep:#0d3f39;
+  --brand-light:#2aa596;
+  --accent:#e8743b;
+  --accent-soft:#fdeee6;
+  --ink:#1b2426;
+  --ink-2:#41504f;
+  --ink-3:#6b7a79;
+  --line:#d8e2e0;
+  --bg:#f4f8f7;
+  --bg-card:#ffffff;
+  --shadow:0 10px 30px rgba(13,63,57,.10);
+  --shadow-sm:0 4px 14px rgba(13,63,57,.08);
+  --radius:16px;
+  --radius-sm:10px;
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .25s ease;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--brand-light);
+  outline-offset:2px;
+  border-radius:6px;
+}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0;font-weight:700;letter-spacing:.2px;}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem);}
+p{margin:0 0 1rem;}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:999;}
+.skip:focus{left:0;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .2s ease,background .25s ease,color .25s ease,box-shadow .25s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand);color:#fff;}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#cf5d27;color:#fff;transform:translateY(-2px);}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--brand-deep);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 4px 12px rgba(20,99,90,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-3);letter-spacing:2px;}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.nav-list{display:flex;align-items:center;gap:1.4rem;}
+.nav-list a{font-size:.94rem;color:var(--ink-2);font-weight:600;position:relative;padding:.2rem 0;}
+.nav-list a::after{
+  content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;
+  background:var(--accent);transition:width .25s ease;border-radius:2px;
+}
+.nav-list a:hover::after,.nav-list a[aria-current="true"]::after{width:100%;}
+.nav-list a:hover{color:var(--brand-deep);}
+.header-cta{display:flex;align-items:center;gap:.7rem;}
+.header-cta .btn{padding:.55rem 1.15rem;font-size:.88rem;}
+@media (max-width:900px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.4rem 1rem 1rem;
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .35s ease,opacity .3s ease,padding .3s ease;
+  }
+  .nav-list.open{max-height:420px;opacity:1;pointer-events:auto;padding-bottom:1.1rem;}
+  .nav-list li{border-bottom:1px dashed var(--line);}
+  .nav-list li:last-child{border-bottom:none;}
+  .nav-list a{display:block;padding:.85rem .2rem;font-size:1rem;}
+  .nav-list a::after{display:none;}
+  .header-cta .btn-ghost{display:none;}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(42,165,150,.20),transparent 65%),
+    radial-gradient(700px 380px at 5% 110%,rgba(232,116,59,.14),transparent 60%),
+    linear-gradient(180deg,#eaf4f2,#f4f8f7 70%);
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:1px;background:var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.8rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:var(--shadow-sm);margin-bottom:1rem;
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero h1{
+  font-size:clamp(1.9rem,3.6vw,3rem);
+  color:var(--brand-deep);margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.15vw,1.1rem);color:var(--ink-2);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.4rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1.2rem;}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--ink-3);}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);background:#fff;
+  border:1px solid var(--line);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+.hero-visual .tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(13,63,57,.86);color:#fff;font-size:.78rem;
+  padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+@media (max-width:900px){
+  .hero{padding:2.6rem 0 2.4rem;}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-stats gapp:.5rem;
+}
+
+/* ---------- sections ---------- */
+.section{padding:3.6rem 0;}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:64ch;margin-bottom:2rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand-light);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{color:var(--brand-deep);margin-bottom:.7rem;}
+.sec-head p{color:var(--ink-2);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:start;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+@media (max-width:1024px){
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:680px){
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .section{padding:2.6rem 0;}
+}
+
+/* card */
+.card{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  height:100%;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8d3;}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e6f5f2,#d3ece7);color:var(--brand);
+  font-size:1.25rem;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.55rem;color:var(--brand-deep);}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0;}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.8rem;color:var(--ink-3);}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.3rem 1.3rem;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.85rem;
+  padding:.25rem .65rem;border-radius:8px;
+}
+.step h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.5rem;}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.steps{grid-template-columns:1fr;}}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.22s ease;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{position:relative;flex:0 1 280px;}
+.search-box input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-family:inherit;font-size:.9rem;
+  color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-light);}
+.search-box .s-ico{
+  position:absolute;right:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:.9rem;pointer-events:none;
+}
+.empty-note{
+  display:none;text-align:center;color:var(--ink-3);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-note.show{display:block;}
+
+/* industry cards with images */
+.ind-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .28s ease,box-shadow .28s ease;
+  display:flex;flex-direction:column;
+}
+.ind-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.ind-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.ind-body{padding:1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.ind-body h3{font-size:1.05rem;color:var(--brand-deep);}
+.ind-body p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.ind-body .foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.chip{font-size:.75rem;background:var(--accent-soft);color:#b0491c;border-radius:999px;padding:.18rem .7rem;font-weight:600;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b0491c;font-weight:700;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.9rem;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .plus{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:#e6f5f2;color:var(--brand);display:grid;place-items:center;
+  font-size:.9rem;transition:transform .28s ease;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1.1rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* news list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:104px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:.9rem;transition:.25s ease;
+}
+.news-item:hover{border-color:#bcd8d3;box-shadow:var(--shadow-sm);transform:translateX(4px);}
+.news-date{
+  background:linear-gradient(150deg,#eaf4f2,#d9ece8);border-radius:10px;
+  text-align:center;padding:.6rem .3rem;color:var(--brand-deep);font-weight:700;
+}
+.news-date b{display:block;font-size:1.2rem;line-height:1.1;}
+.news-date span{font-size:.72rem;color:var(--ink-3);font-weight:500;}
+.news-item h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.25rem;}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0;}
+@media (max-width:520px){
+  .news-item{grid-template-columns:1fr;}
+  .news-date{display:flex;gap:.5rem;align-items:baseline;justify-content:center;}
+}
+
+/* quote / case */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;
+  transition:transform .28s ease,box-shadow .28s ease;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.case::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-light));transform:scaleX(0);
+  transform-origin:left;transition:transform .35s ease;
+}
+.case:hover::before{transform:scaleX(1);}
+.case blockquote{margin:0 0 .9rem;font-size:.95rem;color:var(--ink-2);}
+.case cite{font-style:normal;font-size:.84rem;color:var(--ink-3);font-weight:600;display:block;}
+.case .fav{
+  position:absolute;right:1rem;top:1rem;border:none;background:transparent;
+  cursor:pointer;font-size:1.15rem;color:#c9d6d4;transition:.2s;line-height:1;
+}
+.case .fav:hover{color:var(--accent);transform:scale(1.15);}
+.case .fav.on{color:var(--accent);}
+@media (max-width:1024px){.case-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:680px){.case-grid{grid-template-columns:1fr;}}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#14635a 55%,#1e7f72);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem;}
+.cta-band p{color:#cfe8e4;margin:0;}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem;}
+.cta-band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.55);}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+.cta-band .btn-accent{background:#fff;color:var(--brand-deep);}
+.cta-band .btn-accent:hover{background:#eaf4f2;color:var(--brand-deep);}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr;padding:2rem 1.3rem;}}
+
+/* inline copy */
+.copy-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.copy-row code{
+  background:#eef6f4;border:1px dashed var(--line);border-radius:8px;
+  padding:.32rem .7rem;font-size:.82rem;color:var(--brand-deep);word-break:break-all;
+}
+
+/* footer */
+.site-footer{background:#0f2e2a;color:#c8dedb;padding:3rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer a{color:#c8dedb;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.88rem;color:#a9c4c0;}
+.footer-links li{margin-bottom:.5rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#8fb0ab;
+}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+
+/* back to top + toast + modal */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s ease;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:.3s ease;z-index:120;max-width:90vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,46,42,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:130;
+  opacity:0;visibility:hidden;transition:.28s ease;
+}
+.modal-mask.show{opacity:1;visibility:visible;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow);transform:translateY(14px);transition:.3s ease;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal label{display:block;font-size:.85rem;font-weight:600;color:var(--ink-2);margin:.8rem 0 .3rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#f9fcfb;
+}
+.modal textarea{min-height:96px;resize:vertical;}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;}
+.modal-close{
+  float:right;background:transparent;border:none;font-size:1.3rem;line-height:1;
+  color:var(--ink-3);cursor:pointer;padding:.2rem .4rem;
+}
+.modal-close:hover{color:var(--accent);}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="溯源码 首页">
+      <span class="logo-mark" aria-hidden="true">码</span>
+      <span>溯源码<small>一物一码</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#solution">解决方案</a></li>
+        <li><a href="#process">赋码流程</a></li>
+        <li><a href="#industry">适用行业</a></li>
+        <li><a href="#cases">客户案例</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="#contact">预约演示</a>
+      <a class="btn btn-primary" href="#contact">免费方案</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><i></i>产品追溯一物一码 · 全链路数字化</span>
+        <h1>产品追溯一物一码，让每件商品<em>来源可查</em>、去向可追</h1>
+        <p class="hero-lead">
+          溯源码以「一物一码」为核心，为食品、药品、化妆品、农产品与工业品建立从原料、生产、仓储、流通到终端的完整数据链。每一枚独立编码都是商品的数字身份证，扫码即可核验真伪、查看批次与检测报告，让产品追溯从一次抽检升级为日常可信。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solution">查看解决方案</a>
+          <a class="btn btn-ghost" href="#process">了解赋码流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3.2亿+</b><span>累计赋码商品数</span></div>
+          <div><b>1800+</b><span>合作生产企业</span></div>
+          <div><b>99.98%</b><span>扫码识别成功率</span></div>
+          <div><b>0.6秒</b><span>平均溯源查询响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=70" alt="仓储物流场景中的商品外包装赋有一物一码标签，用于产品追溯扫码核验" loading="eager" width="1200" height="900">
+        <figcaption class="tag">一物一码 · 扫码即溯源</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="solution">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Solution</span>
+        <h2>产品追溯一物一码的四项核心能力</h2>
+        <p>一物一码并非简单地给商品贴一个二维码，而是把身份、数据、验证与运营打通成闭环。溯源码围绕防伪、追溯、营销与监管四个方向，构建可长期演进的产品追溯基础设施。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>唯一身份编码</h3>
+          <p>每件最小销售单元分配全球唯一的加密编码，采用不可复制的随机序列与校验算法，杜绝批量克隆与重复使用，为产品追溯提供可信起点。</p>
+          <div class="meta">支持二维码、双频RFID、明暗码混合</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>全链路数据采集</h3>
+          <p>原料入库、生产投料、质检放行、成品装箱、物流发运、经销商签收各节点实时回传，形成时间线与空间定位双重证据，任一环节异常可即时定位。</p>
+          <div class="meta">API对接ERP、MES、WMS</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>消费者扫码验真</h3>
+          <p>消费者扫码即可查看产品来源、检测报告、生产日期与流通轨迹，首次扫码与重复扫码状态清晰区分，异常查询自动生成预警工单。</p>
+          <div class="meta">首次扫码提示 + 风险预警</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">④</div>
+          <h3>渠道与营销运营</h3>
+          <p>基于一物一码沉淀真实开瓶、开盖、扫码数据，支撑防窜货稽查、区域销量统计与会员积分，让产品追溯数据反哺经营决策。</p>
+          <div class="meta">防窜货 + 积分 + 复购激活</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Workflow</span>
+        <h2>从赋码到查询：一物一码追溯的四步闭环</h2>
+        <p>企业在启动产品追溯项目时，通常最关心落地周期与产线兼容性。溯源码将实施过程拆分为四个可量化阶段，最快可在三周内完成试点批次的赋码上线。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>赋码方案设计</h3>
+          <p>根据包装形式、产线速度与内外部码需求，确定码制、承载材质与喷印方式，同时规划关联关系与数据字段，确保一物一码方案可扩展。</p>
+        </article>
+        <article class="step">
+          <h3>产线集成与关联</h3>
+          <p>在包装线部署视觉检测与自动打印贴标设备，实现单件码、箱码、托盘码的三级关联，剔除漏码与重码，保障赋码数据完整准确。</p>
+        </article>
+        <article class="step">
+          <h3>节点数据回传</h3>
+          <p>打通仓储与物流系统，途经各环节扫码入库，形成从工厂到经销商的可视化轨迹。数据实时同步，异常流向自动触发预警。</p>
+        </article>
+        <article class="step">
+          <h3>终端扫码查询</h3>
+          <p>消费者与监管人员扫码即可获取溯源信息，企业后台同步查看扫码量、地域分布与异常投诉，支撑产品追溯效率持续提升。</p>
+        </article>
+      </div>
+      <div class="copy-row">
+        <span style="font-size:.88rem;color:var(--ink-3);">演示溯源码：</span>
+        <code id="demoCode">SS-49-8823-1176-0245</code>
+        <button class="btn btn-ghost" type="button" id="copyCodeBtn" style="padding:.4rem 1rem;font-size:.82rem;">复制溯源码</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="industry">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Industries</span>
+        <h2>一物一码产品追溯的适用行业</h2>
+        <p>不同行业对追溯粒度与合规要求差异明显。点击标签筛选，查看对应行业的一物一码实践要点与落地价值。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="行业标签筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="tag-btn" data-tag="食品" aria-pressed="false" type="button">食品</button>
+          <button class="tag-btn" data-tag="药品" aria-pressed="false" type="button">药品</button>
+          <button class="tag-btn" data-tag="化妆品" aria-pressed="false" type="button">化妆品</button>
+          <button class="tag-btn" data-tag="农产品" aria-pressed="false" type="button">农产品</button>
+          <button class="tag-btn" data-tag="工业品" aria-pressed="false" type="button">工业品</button>
+        </div>
+        <div class="search-box">
+          <label class="sr" for="indSearch">搜索行业</label>
+          <input id="indSearch" type="search" placeholder="搜索行业或追溯场景" autocomplete="off">
+          <span class="s-ico" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+
+      <div class="grid-3" id="industryGrid">
+        <article class="ind-card" data-tag="食品" data-key="食品 饮料 乳品 批次 保质期">
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=70" alt="食品生产线上饮料瓶身喷印一物一码用于产品追溯与保质期管理" loading="lazy" width="900" height="560">
+          <div class="ind-body">
+            <span class="chip">食品</span>
+            <h3>食品饮料批次追溯</h3>
+            <p>针对乳品、饮料、调味品等高频消费品，一物一码实现批次与保质期的精准绑定，临期批次自动提醒，问题批次可快速召回并锁定流通范围。</p>
+            <div class="foot">
+              <span class="meta" style="font-size:.78rem;color:var(--ink-3);">批次追溯 · 临期预警</span>
+              <button class="like-btn" type="button" data-like>👍 <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ind-card" data-tag="药品" data-key="药品 疫苗 医疗器械 合规 监管">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=70" alt="药品包装盒上的追溯二维码，用于药品一物一码来源核验与监管数据对接" loading="lazy" width="900" height="560">
+          <div class="ind-body">
+            <span class="chip">药品</span>
+            <h3>药品与医疗器械溯源</h3>
+            <p>按照国家药品追溯标准建立单件级数据，衔接监管平台上报要求。一物一码让药品流通链条透明，降低假药风险，支撑召回与不良反应追踪。</p>
+            <div class="foot">
+              <span class="meta" style="font-size:.78rem;color:var(--ink-3);">单件级 · 监管对接</span>
+              <button class="like-btn" type="button" data-like>👍 <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ind-card" data-tag="化妆品" data-key="化妆品 护肤品 防伪 会员 积分">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=70" alt="化妆品瓶身贴上防伪一物一码标签，消费者扫码可进行产品追溯验真" loading="lazy" width="900" height="560">
+          <div class="ind-body">
+            <span class="chip">化妆品</span>
+            <h3>化妆品防伪与会员联动</h3>
+            <p>高端护肤品、彩妆存在较多渠道串货与仿冒风险。一物一码融合防伪验证与积分权益，扫码既完成产品追溯验真，也成为品牌会员运营的入口。</p>
+            <div class="foot">
+              <span class="meta" style="font-size:.78rem;color:var(--ink-3);">防伪验真 · 会员积分</span>
+              <button class="like-btn" type="button" data-like>👍 <span>152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ind-card" data-tag="农产品" data-key="农产品 溯源 种植 基地 地理标志">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=70" alt="农田种植基地的农产品包装附带溯源二维码，展示一物一码产品追溯应用" loading="lazy" width="900" height="560">
+          <div class="ind-body">
+            <span class="chip">农产品</span>
+            <h3>农产品产地到餐桌追溯</h3>
+            <p>为地理标志农产品赋予一物一码，记录种植地块、施肥用药、采收时间与检测结果，消费者扫码即可查看产地实景与农残检测报告，提升品牌溢价。</p>
+            <div class="foot">
+              <span class="meta" style="font-size:.78rem;color:var(--ink-3);">产地溯源 · 检测报告</span>
+              <button class="like-btn" type="button" data-like>👍 <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ind-card" data-tag="工业品" data-key="工业品 零部件 设备 售后 质保">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70" alt="工业零部件包装上的一物一码标识，用于设备产品追溯与质保管理" loading="lazy" width="900" height="560">
+          <div class="ind-body">
+            <span class="chip">工业品</span>
+            <h3>工业零部件与设备追溯</h3>
+            <p>面向汽配、机械、电子元器件等领域，一物一码记录生产工单、检验批次与质保期限，售后维修可快速核对原厂真伪与配件履历，减少纠纷。</p>
+            <div class="foot">
+              <span class="meta" style="font-size:.78rem;color:var(--ink-3);">工单绑定 · 质保核验</span>
+              <button class="like-btn" type="button" data-like>👍 <span>64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ind-card" data-tag="食品" data-key="食品 白酒 酒类 防伪 窜货 开瓶">
+          <img src="https://images.unsplash.com/photo-1607706189992-eae578626c86?auto=format&fit=crop&w=900&q=70" alt="白酒瓶盖内嵌一物一码防伪标签，开瓶扫码实现产品追溯与渠道稽查" loading="lazy" width="900" height="560">
+          <div class="ind-body">
+            <span class="chip">食品</span>
+            <h3>酒类防伪与窜货稽查</h3>
+            <p>瓶盖内码与盒身外码形成一物一码双码关联，消费者开瓶扫码验真并参与积分，企业依据扫码地域识别窜货行为，实现产品追溯与渠道秩序双重管控。</p>
+            <div class="foot">
+              <span class="meta" style="font-size:.78rem;color:var(--ink-3);">双码关联 · 防窜货</span>
+              <button class="like-btn" type="button" data-like>👍 <span>203</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的行业，请尝试其他关键词，例如「食品」「药品」「化妆品」。</p>
+
+      <div class="copy-row">
+        <span style="font-size:.88rem;color:var(--ink-3);">当前页面链接：</span>
+        <code id="pageLink">https://www.suyuanma.example/#industry</code>
+        <button class="btn btn-ghost" type="button" id="copyLinkBtn" style="padding:.4rem 1rem;font-size:.82rem;">复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Customer Voices</span>
+        <h2>客户如何评价一物一码产品追溯</h2>
+        <p>来自生产、品控与渠道管理一线的反馈，是一物一码方案是否真正可用的直接标尺。点击右上角收藏，可保留你关注的项目评述。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <button class="fav" type="button" aria-label="收藏此评述" aria-pressed="false">☆</button>
+          <blockquote>“产线速度每分钟 120 瓶，赋码设备必须跟得上。溯源码的一物一码方案与我们的包装线无缝对接，漏码率控制在万分之一以下，产品追溯数据首次实现当天入库当天可查。”</blockquote>
+          <cite>某乳品集团 · 生产负责人</cite>
+        </article>
+        <article class="case">
+          <button class="fav" type="button" aria-label="收藏此评述" aria-pressed="false">☆</button>
+          <blockquote>“过去发现一批原料异常，只能整批下架。现在通过一物一码反向追溯，两小时内就能锁定受影响的 37 个批次与 12 个流向区域，召回成本下降一半以上。”</blockquote>
+          <cite>某调味品企业 · 品控经理</cite>
+        </article>
+        <article class="case">
+          <button class="fav" type="button" aria-label="收藏此评述" aria-pressed="false">☆</button>
+          <blockquote>“扫码验证让消费者很安心，复购率明显提升。更意外的是，一物一码带来的区域扫码数据，帮我们识别出三个跨区窜货的经销商，渠道管理顺畅了许多。”</blockquote>
+          <cite>某美妆品牌 · 渠道总监</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2>产品追溯与一物一码行业观察</h2>
+        <p>围绕赋码技术、监管要求与消费信任，整理近期值得关注的实践动态。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>明码与暗码结合，一物一码防伪进入双层验证阶段</h3>
+            <p>越来越多品牌采用明码扫码溯源、暗码后台核验的双层结构，既保留消费者可见的溯源入口，也提高仿冒者破解门槛，产品追溯的可信度进一步提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>15</b><span>11月</span></div>
+          <div>
+            <h3>食品企业加速一物一码试点，批次颗粒度成关注焦点</h3>
+            <p>在多起原料风波之后，食品制造企业更看重追溯的最小颗粒度。专家指出，一物一码若只能定位到批次，召回效率有限，应逐步推进到单件级数据采集。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>02</b><span>11月</span></div>
+          <div>
+            <h3>扫码数据反哺供应链：产品追溯正在变成经营仪表盘</h3>
+            <p>一物一码沉淀的扫码量、地域与时间分布，正被用于判断动销速度与库存流速。企业不再把追溯视为纯合规成本，而是将数据纳入补货与营销决策。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>20</b><span>10月</span></div>
+          <div>
+            <h3>如何评估一物一码服务商：稳定性、合规性与扩展能力</h3>
+            <p>选型时可重点考察赋码系统的并发承载与离线补传能力、数据对接标准，以及是否支持后续接入会员体系。产品追溯项目通常运行五年以上，长期演进能力同样关键。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于产品追溯一物一码的常见问题</h2>
+        <p>以下是企业在方案调研阶段最常提出的问题，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            一物一码与普通的二维码防伪有什么区别？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>普通防伪码往往按批次生成，存在被批量复制或重复查询的情况。一物一码为每件商品分配独立编号，并记录首次扫码时间、地点与查询次数，一旦出现异地重复查询会自动预警，因此它同时具备身份唯一性与行为可见性，是产品追溯体系的基础。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            实施一物一码需要改造现有生产线吗？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>多数情况下以加装设备为主。常见的做法是在包装线末端增加喷码或贴标工位，并配合视觉检测剔除漏码、重码产品，再通过采集控制器与现有 MES 或 WMS 对接。对于已有喷码机的产线，往往只需升级软件与数据接口，无需整线更换。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            扫码量很大时，溯源查询会不会变慢？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>溯源码采用分级缓存与读写分离架构，常用溯源信息直接命中边缘节点，历史轨迹异步查询，单次查询平均响应控制在 0.6 秒以内。同时支持营销高峰期的弹性扩容，避免因活动集中扫码导致验证入口不可用。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            一物一码的数据能否与会员营销打通？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>可以。溯源码天然绑定商品单件身份，扫码后可识别开瓶、开盖、拆箱等消费行为，适合发放积分、优惠券或抽奖权益。企业既保留了产品追溯能力，也获得了一条从线下商品直达消费者的低成本触点。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            小型企业是否适合一开始就做一物一码？
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>建议分两步走。先用少量重点产品线完成试点，验证赋码稳定性与数据回传链路，再按销量逐步扩大范围。一物一码的投入与包装量、码制形式相关，试点阶段的成本可控，也便于在正式推广前调整字段设计。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>为你的产品规划一套可信的一物一码追溯方案</h2>
+          <p>告诉我们产品形态、日均赋码量与现有系统情况，溯源码顾问将在两个工作日内提供一物一码落地方案与试点建议，并协助评估产品追溯所需的硬件与接口清单。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-accent" type="button" id="openPlan">获取追溯方案</button>
+          <button class="btn btn-ghost" type="button" id="openReport">提交问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>溯源码 · 产品追溯一物一码</h4>
+        <p>专注一物一码体系建设，覆盖防伪溯源、全链路追溯、渠道稽查与扫码营销，服务食品、药品、化妆品、农产品与工业品制造企业。</p>
+      </div>
+      <div>
+        <h4>方案能力</h4>
+        <ul class="footer-links">
+          <li><a href="#solution">唯一身份编码</a></li>
+          <li><a href="#solution">全链路数据采集</a></li>
+          <li><a href="#solution">消费者扫码验真</a></li>
+          <li><a href="#solution">渠道与营销运营</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul class="footer-links">
+          <li><a href="#process">赋码实施流程</a></li>
+          <li><a href="#industry">适用行业</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul class="footer-links">
+          <li>服务热线：400-820-6688</li>
+          <li>邮箱：service@suyuanma.example</li>
+          <li>地址：上海市浦东新区张江路 168 号</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溯源码 产品追溯一物一码 版权所有</span>
+      <span>本页内容用于展示一物一码与产品追溯方案，实际业务请以顾问确认为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="planModal" role="dialog" aria-modal="true" aria-labelledby="planTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="planTitle">获取一物一码追溯方案</h3>
+    <p>填写基本信息，顾问将结合你的产品形态给出产品追溯落地建议。</p>
+    <label for="planProduct">产品类别</label>
+    <input id="planProduct" type="text" placeholder="例如：乳品 / 化妆品 / 农产品">
+    <label for="planVolume">日均赋码量</label>
+    <input id="planVolume" type="text" placeholder="例如：5 万件">
+    <label for="planContact">联系方式</label>
+    <input id="planContact" type="text" placeholder="手机号或企业邮箱">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>稍后再说</button>
+      <button class="btn btn-primary" type="button" id="submitPlan">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>遇到溯源查询异常或方案说明不清楚，可直接描述，我们会安排技术同学跟进。</p>
+    <label for="reportText">问题描述</label>
+    <textarea id="reportText" placeholder="请描述你遇到的具体问题，例如扫码提示重复查询"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitReport">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 行业标签筛选 + 搜索 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#industryGrid .ind-card'));
+  var searchInput = document.getElementById('indSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = (!kw) || key.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(span.textContent, 10);
+      span.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已标记为有帮助' : '已取消点赞');
+    });
+  });
+
+  /* 收藏评述 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      showToast(on ? '已收藏这条产品追溯评述' : '已取消收藏');
+    });
+  });
+
+  /* 复制溯源码 / 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动选择文本'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyCodeBtn').addEventListener('click', function(){
+    copyText(document.getElementById('demoCode').textContent, '溯源码已复制到剪贴板');
+  });
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyText(document.getElementById('pageLink').textContent, '页面链接已复制，可分享给同事');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 弹窗 */
+  var planModal = document.getElementById('planModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){
+    m.classList.add('show');
+    var first = m.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.getElementById('openPlan').addEventListener('click', function(){ openModal(planModal); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal(reportModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      closeModal(b.closest('.modal-mask'));
+    });
+  });
+  [planModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(planModal);
+      closeModal(reportModal);
+    }
+  });
+  document.getElementById('submitPlan').addEventListener('click', function(){
+    var c = document.getElementById('planContact').value.trim();
+    if(!c){
+      showToast('请先填写联系方式，便于顾问回复');
+      document.getElementById('planContact').focus();
+      return;
+    }
+    closeModal(planModal);
+    showToast('方案需求已提交，顾问将在两个工作日内联系你');
+  });
+  document.getElementById('submitReport').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    if(!t){
+      showToast('请简单描述遇到的问题');
+      document.getElementById('reportText').focus();
+      return;
+    }
+    closeModal(reportModal);
+    showToast('反馈已收到，感谢你帮助我们改进溯源体验');
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['solution','process','industry','cases','news','faq'];
+  var links = navList.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+  </html>
