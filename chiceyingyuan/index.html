@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>驰策影院_私人影院点播体验_沉浸观影空间</title>
+<meta name="description" content="驰策影院是专注私人点播观影的品牌，提供沉浸式包厢、海量片源与贴心服务，带来舒适安静的驰策影院观影体验。">
+<meta name="keywords" content="驰策影院,私人影院,点播影院,沉浸式观影">
+<meta property="og:title" content="驰策影院_私人影院点播体验_沉浸观影空间">
+<meta property="og:description" content="驰策影院提供沉浸式包厢、海量片源与细致服务，打造安静舒适的私人点播观影空间。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e08a3c;
+  --accent-2:#f2b46b;
+  --bg:#f4f7fa;
+  --surface:#ffffff;
+  --ink:#1a2430;
+  --muted:#5a6a7a;
+  --line:#dbe4ec;
+  --ok:#2e7d5b;
+  --shadow:0 10px 30px rgba(20,40,70,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei","Noto Sans SC",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:clamp(15px,1rem + 0.1vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;font-size:1.25rem;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 14px rgba(31,58,95,.35);
+}
+nav.primary ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.primary a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--muted);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.primary a:hover,nav.primary a:focus{background:#eaf1f7;color:var(--brand)}
+nav.primary a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:1.1rem;cursor:pointer;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  nav.primary{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:var(--shadow);
+  }
+  nav.primary.open{max-height:420px}
+  nav.primary ul{flex-direction:column;padding:.6rem 4%}
+  nav.primary a{padding:.8rem 1rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#132a45 0%,#1f3a5f 45%,#2f6f8f 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-30%;
+  width:70vw;height:70vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle at 40% 40%,rgba(242,180,107,.35),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.14);padding:.35rem .8rem;border-radius:99px;
+  color:var(--accent-2);font-weight:700;margin-bottom:1rem;
+}
+h1{font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:#dbe8f3;max-width:38em;margin:0 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:99px;font-weight:700;cursor:pointer;
+  border:1.5px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a1a06;box-shadow:0 10px 24px rgba(224,138,60,.35)}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2.2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:clamp(1.4rem,2.4vw,1.9rem);color:#fff;line-height:1.2}
+.stat span{font-size:.85rem;color:#bcd0e2}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.36);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-visual .badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(15,28,45,.78);backdrop-filter:blur(6px);
+  color:#fff;font-size:.82rem;padding:.45rem .8rem;border-radius:99px;
+  display:flex;align-items:center;gap:.4rem;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:#68e3a5;display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/9}
+}
+
+/* section base */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+section.alt{background:var(--surface)}
+.sec-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.sec-tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.45rem,2.7vw,2rem);line-height:1.3;margin:.35rem 0 .6rem;color:var(--brand)}
+.sec-head p{color:var(--muted);margin:0}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 8px rgba(20,40,70,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6e6}
+.card h3{margin:.8rem 0 .5rem;font-size:1.1rem;color:var(--brand)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f1f8,#d3e6f3);color:var(--brand-2);font-size:1.25rem;font-weight:800;
+}
+
+/* rooms gallery */
+.room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.room{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 8px rgba(20,40,70,.05);
+  transition:transform .25s,box-shadow .25s;
+}
+.room:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.room img{aspect-ratio:16/10;width:100%;object-fit:cover;transition:transform .5s}
+.room:hover img{transform:scale(1.06)}
+.room-body{padding:1.2rem 1.3rem 1.4rem}
+.room-body h3{margin:0 0 .4rem;font-size:1.12rem;color:var(--brand)}
+.room-body p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem}
+.room-meta{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  font-size:.78rem;padding:.22rem .62rem;border-radius:99px;
+  background:#eef4f9;color:var(--brand-2);font-weight:600;border:1px solid #d9e7f2;
+}
+
+/* filter + film list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.filter-bar .search{
+  flex:1 1 240px;min-width:200px;position:relative;
+}
+.filter-bar input[type=search]{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border-radius:99px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,111,143,.14);outline:none}
+.filter-bar .search::before{content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.5rem 1rem;border-radius:99px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.film-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.film{
+  display:flex;gap:.9rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:14px;padding:.9rem;transition:box-shadow .2s,transform .2s;
+}
+.film:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.film img{width:88px;height:124px;object-fit:cover;border-radius:10px;flex:0 0 auto;background:#e6eef5}
+.film-info h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand);line-height:1.35}
+.film-info .rate{color:var(--accent);font-weight:800;font-size:.88rem}
+.film-info p{margin:.35rem 0 0;font-size:.85rem;color:var(--muted)}
+.empty-note{color:var(--muted);font-style:normal;padding:1rem 0;display:none}
+
+/* services */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.75rem;color:var(--muted)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.35rem;height:1.35rem;border-radius:50%;
+  background:#e4f3ec;color:var(--ok);font-size:.8rem;font-weight:800;
+  display:grid;place-items:center;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.4rem;font-size:2.4rem;font-weight:900;
+  color:#eaf1f7;line-height:1;
+}
+.step h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand);position:relative}
+.step p{margin:0;color:var(--muted);font-size:.93rem;position:relative}
+
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.review{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;
+}
+.review::before{content:"“";position:absolute;right:1rem;top:.3rem;font-size:3rem;color:#e3edf5;font-family:Georgia,serif}
+.review p{margin:0 0 1rem;color:var(--ink);font-size:.96rem}
+.who{display:flex;align-items:center;gap:.7rem}
+.avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;color:#fff;font-weight:800}
+.who b{display:block;font-size:.92rem}
+.who span{font-size:.8rem;color:var(--muted)}
+.like-btn{
+  margin-left:auto;background:#f2f7fb;border:1px solid var(--line);border-radius:99px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:#fdf0e2;border-color:var(--accent);color:#b5651d;font-weight:700}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:.8rem;overflow:hidden;transition:border-color .2s}
+.faq-item[open]{border-color:#c3d6e6;box-shadow:0 6px 18px rgba(20,40,70,.07)}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .2s}
+.faq-item[open] summary::after{content:"–";}
+.faq-body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 44px rgba(31,58,95,.28);
+}
+@media (max-width:820px){.cta{grid-template-columns:1fr;text-align:center}}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#d7e5f0;margin:0 0 1.4rem}
+.cta .tools{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-start}
+@media (max-width:820px){.cta .tools{justify-content:center}}
+.mini-btn{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:99px;padding:.6rem 1.15rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:background .2s,transform .2s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.26);transform:translateY(-2px)}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#2a1a06}
+
+/* footer */
+footer.site{background:#0f1e30;color:#9fb4c8;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;margin:0 0 .9rem;font-size:1rem}
+footer.site a:hover{color:var(--accent-2)}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.5rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#152b43;color:#fff;padding:.75rem 1.4rem;border-radius:99px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"EntertainmentBusiness",
+  "name":"驰策影院",
+  "description":"驰策影院是专注私人点播观影的品牌，提供沉浸式包厢、海量片源与细致服务。",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
+  "url":"https://www.chice-cinema.example/",
+  "telephone":"400-820-1988",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"上海市","streetAddress":"静安区光影路 66 号驰策影院中心"},
+  "openingHours":"Mo-Su 10:00-02:00",
+  "priceRange":"¥¥",
+  "sameAs":["https://www.chice-cinema.example/"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="驰策影院首页">
+      <span class="logo-mark" aria-hidden="true">驰</span>驰策影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#experience" aria-current="true">观影体验</a></li>
+        <li><a href="#rooms">特色包厢</a></li>
+        <li><a href="#library">片源与排期</a></li>
+        <li><a href="#service">服务流程</a></li>
+        <li><a href="#reviews">真实口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">私人点播 · 沉浸观影</span>
+        <h1 id="heroTitle">驰策影院，让每一部电影<em>只属于你和同行的人</em></h1>
+        <p class="lead">驰策影院以独立包厢、精选片源和专业声画系统为核心，为想把电影看完整、看舒服的人准备一处安静空间。在这里，灯光、音量与节奏都交给你掌控，观影像一场不被打断的私享仪式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rooms">查看特色包厢</a>
+          <a class="btn btn-ghost" href="#library">浏览片源排期</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36 间</b><span>独立观影包厢</span></div>
+          <div class="stat"><b>1200+</b><span>持续更新的片源</span></div>
+          <div class="stat"><b>4K / 杜比</b><span>声画标准</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="驰策影院包厢内的弧形巨幕与柔和座椅灯光" loading="eager" width="900" height="675">
+        <span class="badge"><span class="dot" aria-hidden="true"></span>今日包厢开放中</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="alt" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">观影体验</span>
+        <h2 id="expTitle">为什么越来越多人选择驰策影院</h2>
+        <p>比起在拥挤影厅里迁就陌生人的节奏，驰策影院把观影的决定权交还给观众。我们围绕“安静、清晰、自在”三个关键词打磨整套体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎧</div>
+          <h3>沉浸声场，不串扰</h3>
+          <p>每间包厢独立声学处理，配合定向环绕音响，对白清晰、低频沉稳。周边包厢的声音彼此隔离，让驰策影院的观影过程不被打断。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛋️</div>
+          <h3>可调节的舒适座椅</h3>
+          <p>宽幅躺椅与可调靠背支持长时间观影，包厢内温度、灯光亮度可自行设定，起身走动也不会打扰同行的人。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎬</div>
+          <h3>片源持续更新</h3>
+          <p>经典重映、院线热片与独立佳作并重，每周更新片单。点播即看，无需排队，也不必担心错过场次。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍿</div>
+          <h3>零食饮品随手可得</h3>
+          <p>包厢内一键呼叫服务，爆米花、气泡水与热茶现做现送，观影途中不必离席，也不影响画面沉浸感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">👨‍👩‍👧</div>
+          <h3>适合各种同行组合</h3>
+          <p>情侣小聚、亲子观影、朋友包场与公司团建，驰策影院都能按人数匹配包厢规格，座位与路线提前为你排好。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⏰</div>
+          <h3>时间灵活，随到随看</h3>
+          <p>营业至凌晨，支持预约与到店即看。临时改期或加时，可通过门店前台或线上客服快速调整，行程更从容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms" aria-labelledby="roomsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">特色包厢</span>
+        <h2 id="roomsTitle">驰策影院包厢类型一览</h2>
+        <p>从两人小空间到十二人观影厅，房间面积、座椅数量与声画配置逐一说明，方便你按下一次见面的场合挑选。</p>
+      </div>
+      <div class="room-grid">
+        <article class="room">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=80" alt="驰策影院双人微光包厢的双人沙发与投影幕布" loading="lazy" width="900" height="563">
+          <div class="room-body">
+            <h3>双人微光包厢</h3>
+            <p>约 12 平方米，两张可躺座椅，适合情侣与好友小聚。幕布尺寸适中，距离感刚好，声音不必开到很大也很清楚。</p>
+            <div class="room-meta"><span class="chip">2 人</span><span class="chip">12㎡</span><span class="chip">4K 投影</span></div>
+          </div>
+        </article>
+        <article class="room">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80" alt="驰策影院三人家庭包厢的暖色灯光与宽排座椅" loading="lazy" width="900" height="563">
+          <div class="room-body">
+            <h3>三人家庭包厢</h3>
+            <p>前排可调节距幕距离，亲子观影不费眼。配有小桌板与儿童饮品架，带小朋友的客人可以轻松照看。</p>
+            <div class="room-meta"><span class="chip">3 人</span><span class="chip">16㎡</span><span class="chip">护眼模式</span></div>
+          </div>
+        </article>
+        <article class="room">
+          <img src="https://images.unsplash.com/photo-1615986201152-7686a4867f30?auto=format&fit=crop&w=900&q=80" alt="驰策影院四人静谧包厢中的长沙发与环形影音设备" loading="lazy" width="900" height="563">
+          <div class="room-body">
+            <h3>四人静谧包厢</h3>
+            <p>驰策影院人气最高的房型，四座围绕巨幕展开，声场覆盖均匀。适合周末朋友专场与小型生日观影。</p>
+            <div class="room-meta"><span class="chip">4 人</span><span class="chip">22㎡</span><span class="chip">环绕声场</span></div>
+          </div>
+        </article>
+        <article class="room">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=900&q=80" alt="驰策影院六人聚会包厢的阶梯座位与长条灯带" loading="lazy" width="900" height="563">
+          <div class="room-body">
+            <h3>六人聚会包厢</h3>
+            <p>错层布局保证后排视野，适合朋友包场与主题观影会。可在包厢内举办小型讨论，观影结束后顺手聊几句也很自然。</p>
+            <div class="room-meta"><span class="chip">6 人</span><span class="chip">30㎡</span><span class="chip">错层视野</span></div>
+          </div>
+        </article>
+        <article class="room">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=80" alt="驰策影院十二人团体观影厅的大型银幕与排灯" loading="lazy" width="900" height="563">
+          <div class="room-body">
+            <h3>十二人团体观影厅</h3>
+            <p>面向公司团建与社团活动，配备独立休息区与主讲位。可提前布置演示内容，在观影前安排短会或分享环节。</p>
+            <div class="room-meta"><span class="chip">12 人</span><span class="chip">48㎡</span><span class="chip">主放映位</span></div>
+          </div>
+        </article>
+        <article class="room">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=900&q=80" alt="驰策影院深夜专场包厢的深蓝氛围灯与单人沙发" loading="lazy" width="900" height="563">
+          <div class="room-body">
+            <h3>深夜单人包厢</h3>
+            <p>为独享一部片的人准备，安静、私密、随时开演。包厢配隔音门与独立空调，适合深夜放松与独自复盘一部老片。</p>
+            <div class="room-meta"><span class="chip">1 人</span><span class="chip">9㎡</span><span class="chip">隔音门</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="alt" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">片源与排期</span>
+        <h2 id="libTitle">本周驰策影院推荐片单</h2>
+        <p>输入片名或选择标签，即时筛选当前可点播的片源。片单每周四更新，热门影片建议提前预约时段。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <div class="search">
+          <input type="search" id="filmSearch" placeholder="搜索片名、类型或导演，例如：悬疑" aria-label="搜索片源">
+        </div>
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="院线">院线</button>
+        <button class="tag-btn" data-tag="经典">经典</button>
+        <button class="tag-btn" data-tag="亲子">亲子</button>
+        <button class="tag-btn" data-tag="纪录片">纪录片</button>
+        <button class="tag-btn" data-tag="悬疑">悬疑</button>
+      </div>
+      <div class="film-grid" id="filmGrid">
+        <article class="film" data-tags="院线 悬疑">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的悬疑院线影片海报风格画面" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>雾港来信</h3><span class="rate">8.7 分</span><p>悬疑 / 院线 · 128 分钟</p></div>
+        </article>
+        <article class="film" data-tags="院线">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的都市院线影片场景" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>城市第三班车</h3><span class="rate">8.4 分</span><p>剧情 / 院线 · 112 分钟</p></div>
+        </article>
+        <article class="film" data-tags="经典 悬疑">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的黑白经典悬疑电影画面" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>旧钟楼的第十三层</h3><span class="rate">9.1 分</span><p>悬疑 / 经典 · 105 分钟</p></div>
+        </article>
+        <article class="film" data-tags="亲子">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的亲子动画电影画面" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>云朵搬运工</h3><span class="rate">8.2 分</span><p>动画 / 亲子 · 92 分钟</p></div>
+        </article>
+        <article class="film" data-tags="纪录片">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的自然纪录片山景画面" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>山脊之上</h3><span class="rate">8.9 分</span><p>纪录片 · 86 分钟</p></div>
+        </article>
+        <article class="film" data-tags="经典 亲子">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的经典家庭影片画面" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>院子里的树</h3><span class="rate">8.5 分</span><p>家庭 / 经典 · 98 分钟</p></div>
+        </article>
+        <article class="film" data-tags="院线 纪录片">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的城市纪录片画面" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>巷口的光</h3><span class="rate">8.3 分</span><p>纪录片 / 院线 · 74 分钟</p></div>
+        </article>
+        <article class="film" data-tags="经典">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=300&q=80" alt="驰策影院片单中的修复版经典电影画面" loading="lazy" width="300" height="420">
+          <div class="film-info"><h3>长夜将尽</h3><span class="rate">8.8 分</span><p>剧情 / 修复版 · 136 分钟</p></div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" role="status" aria-live="polite">没有匹配到相关片源，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="srvTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="sec-tag">服务流程</span>
+          <h2 id="srvTitle">在驰策影院，观影可以很简单</h2>
+          <p style="color:var(--muted)">从选片到散场，我们把琐碎的环节压缩到最少。你只需要决定看什么、和谁一起看，剩下的交给门店。</p>
+          <ul class="checklist">
+            <li>线上预约或到店选房，前台按人数匹配包厢与时段。</li>
+            <li>进入包厢后灯光自动调暗，工作人员确认片源与音量。</li>
+            <li>观影途中需要饮品或毯子，一键呼叫即到，无需离席。</li>
+            <li>散场后可延长休息时间，不催促、不打扰。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=900&q=80" alt="驰策影院前台接待区与等候沙发" loading="lazy" width="900" height="619">
+      </div>
+      <div class="steps" style="margin-top:clamp(2rem,4vw,3rem)">
+        <div class="step"><h3>选房预约</h3><p>告知人数与到达时间，我们为你保留合适的包厢，并提示该时段的热门片源。</p></div>
+        <div class="step"><h3>入厅准备</h3><p>到店确认片单与时长，选择饮品零食，包厢灯光与空调按你的偏好预先设定。</p></div>
+        <div class="step"><h3>私享观影</h3><p>灯光渐暗，声场开启。驰策影院的服务全程保持安静，只在需要时出现。</p></div>
+        <div class="step"><h3>轻松散场</h3><p>影片结束后灯光缓缓亮起，可留座休息片刻，再从容离场。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="alt" aria-labelledby="revTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">真实口碑</span>
+        <h2 id="revTitle">他们这样描述驰策影院</h2>
+        <p>来自不同包厢、不同场次的观影反馈，覆盖情侣、亲子、团建与个人观众。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <p>包厢隔音处理得很到位，看完两个小时完全没被打扰。灯光和音量都是自己调的，这种自在感是影院里没有的。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><span><b>林女士</b><span>四人静谧包厢</span></span>
+            <button class="like-btn" type="button" data-likes="126">赞 <span>126</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>带孩子看动画，前排距离刚好不费眼，中途要水按一下就有工作人员送来。整个过程比想象轻松很多。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span><b>周先生</b><span>三人家庭包厢</span></span>
+            <button class="like-btn" type="button" data-likes="88">赞 <span>88</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>公司团建选了十二人厅，放映前还能放演示内容。结束后大家顺手聊了半小时，安排得很顺，下次还想再来。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><span><b>陈主管</b><span>十二人团体观影厅</span></span>
+            <button class="like-btn" type="button" data-likes="64">赞 <span>64</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>深夜一个人看老片，房间安静得像把时间按下了暂停。片源更新频率也高，总能翻到没看过的。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">吴</span><span><b>吴同学</b><span>深夜单人包厢</span></span>
+            <button class="like-btn" type="button" data-likes="152">赞 <span>152</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="sec-tag">常见问题</span>
+        <h2 id="faqTitle">关于驰策影院的常见疑问</h2>
+        <p>预约、时长、片源与团建安排，集中回答大家最常问的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>驰策影院需要提前预约吗？</summary>
+          <div class="faq-body">建议提前预约，尤其是周末与节假日。热门包厢与热片时段常被订满，提前一天预约可优先挑选房型；工作日到店即看通常也有空余。</div>
+        </details>
+        <details class="faq-item">
+          <summary>一部电影时长如何计费？可以中途加时吗？</summary>
+          <div class="faq-body">包厢按预约时段计费，影片结束前如想继续观看，可向前台申请加时。若后续时段未被预订，我们会优先为你保留房间，加时费用当场结算。</div>
+        </details>
+        <details class="faq-item">
+          <summary>片源多久更新一次？可以自带影片吗？</summary>
+          <div class="faq-body">驰策影院片源每周四更新，院线、经典与纪录片同步补充。出于版权与设备兼容考虑，一般不接受自带设备播放，如确有需要可提前与门店沟通确认。</div>
+        </details>
+        <details class="faq-item">
+          <summary>包厢内可以带食物和饮料吗？</summary>
+          <div class="faq-body">可以，但不建议携带气味浓烈的食物。包厢内提供现做爆米花、气泡水与热茶，可通过一键呼叫送达，部分套餐已包含饮品。</div>
+        </details>
+        <details class="faq-item">
+          <summary>团建或包场能提前布置吗？</summary>
+          <div class="faq-body">十二人团体观影厅支持提前布置与演示内容播放，需在预约时说明用途。我们会预留进场准备时间，并协助调试投屏与音响。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把下一场观影，交给驰策影院</h2>
+          <p>想看的片、想留的时间、想陪的人，一次告诉我们。门店会为你安排好包厢与场次，剩下的就是坐稳、调暗灯光、开始放映。</p>
+        </div>
+        <div class="tools">
+          <button class="mini-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+          <button class="mini-btn" id="copyBtn" type="button">复制链接</button>
+          <button class="mini-btn" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.8rem"><span class="logo-mark" aria-hidden="true">驰</span>驰策影院</div>
+        <p style="margin:0;font-size:.9rem;max-width:26em">驰策影院专注私人点播观影，以独立包厢、精选片源和细致服务，为每一次相遇保留安静的观影空间。</p>
+      </div>
+      <div>
+        <h4>观影导航</h4>
+        <ul>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#rooms">特色包厢</a></li>
+          <li><a href="#library">片源与排期</a></li>
+          <li><a href="#service">服务流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门包厢</h4>
+        <ul>
+          <li><a href="#rooms">双人微光包厢</a></li>
+          <li><a href="#rooms">四人静谧包厢</a></li>
+          <li><a href="#rooms">六人聚会包厢</a></li>
+          <li><a href="#rooms">十二人观影厅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店信息</h4>
+        <ul>
+          <li>上海市静安区光影路 66 号</li>
+          <li>预约电话：400-820-1988</li>
+          <li>营业时间：10:00 — 次日 02:00</li>
+          <li>地铁 2 号线光影街站步行 5 分钟</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 驰策影院 · 私人点播观影空间</span>
+      <span>沪ICP备2026-1988号 · 本站内容仅作品牌展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      nav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 片源搜索与标签筛选 */
+  var searchInput = document.getElementById('filmSearch');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var films = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(f){
+      var tags = (f.getAttribute('data-tags') || '');
+      var text = f.textContent.toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      f.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var countEl = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-likes'),10);
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var n = on ? base + 1 : base;
+      countEl.textContent = n;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.nodeValue = on ? '已赞 ' : '赞 ';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 收藏切换 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏驰策影院，稍后可再次查看。' : '已取消收藏。');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板。');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接。'); });
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接。');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'驰策影院 · 私人点播观影空间', text:'一起去看一场只属于我们的电影。', url:window.location.href})
+        .catch(function(){});
+    }else{
+      showToast('可复制本页链接，发送给同行的朋友。');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
